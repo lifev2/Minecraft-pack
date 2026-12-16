@@ -1,0 +1,13 @@
+name = "Wind's Spellbooks : Iron's Spells 'n Spellbooks Addon"
+filename = "wind_spellbooks-1.20.1-1.0.3.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "03514598805ea8e550110d240837c0c007885a6a"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8486282
+project-id = 1519158

@@ -1,0 +1,13 @@
+name = "XNet"
+filename = "xnet-1.20-6.1.10.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "d60ef78c275eeb4055ef2fd78f5f32644da804e8"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10108452
+project-id = 260912

@@ -1,0 +1,13 @@
+name = "Testwirj"
+author = "lifev2"
+version = "1.0.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "415b0e1e606dc2ef2764025a4f56925fffebcd58034a9e8d2e433d369aa69564"
+
+[versions]
+forge = "47.4.29"
+minecraft = "1.20.1"

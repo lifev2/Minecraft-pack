@@ -1,0 +1,13 @@
+name = "Construction Wands Revived"
+filename = "ConstructionWandsRevived-1.20.1-4.0.3-Forge.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "fb31e91992b5b8d3870a0565bfa41cd01fb1d9a4"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9528304
+project-id = 1395288

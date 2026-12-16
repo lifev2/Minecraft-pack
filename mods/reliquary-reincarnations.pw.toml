@@ -1,0 +1,13 @@
+name = "Reliquary Reincarnations"
+filename = "reliquary-1.20.1-2.0.69.1603.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "df5669872a58d06efce6ca639dd95c62d6b8b858"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9692565
+project-id = 241319

@@ -1,0 +1,13 @@
+name = "Sanguine Neural Networks [Hostile Neural Networks Addon]"
+filename = "sanguine_networks-1.20.1-2.0.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "a01fddc10ae61c4cf4bf372fe623f7527220e349"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9119617
+project-id = 1111092

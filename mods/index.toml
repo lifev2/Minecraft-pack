@@ -1,0 +1,1101 @@
+hash-format = "sha256"
+
+[[files]]
+file = "Ad-Astra-Giselle-Addon-forge-1.20.1-6.28.jar"
+hash = "b49d7106e58c19204ccb2a739f9fb2f3eb14178eefb2275b89d814510280ad9f"
+
+[[files]]
+file = "Apotheosis-1.20.1-7.4.8.jar"
+hash = "5ed8c17cf62837bb649d1054e3e4fe93c4d9bdec98fe9f332e2637a260da30da"
+
+[[files]]
+file = "Apothic Supplementaries - Enchanting - 0.1.2a.jar"
+hash = "dff56516fffbf97cdb781958aa3a694cc1d668e8e79baa9af689b609b3610b86"
+
+[[files]]
+file = "ApothicAttributes-1.20.1-1.3.7.jar"
+hash = "68487b11c0d4e2f67a85f2b04bf65e99ac15294f2923f4391f83e9542293187a"
+
+[[files]]
+file = "Applied-Mekanistics-1.4.3.jar"
+hash = "e1aafd9c2ae1cab7bb6905ec61718aed41b9f07c05148c9a033e4bb886173d2c"
+
+[[files]]
+file = "BetterAdvancements-Forge-1.20.1-0.6.0.73.jar"
+hash = "21bb5d5541f740851d0f7cc5116708a58335acf5e76eb41209568523ff152a56"
+
+[[files]]
+file = "BetterF3-7.0.2-Forge-1.20.1.jar"
+hash = "e46ced73bdf78a59573a7188cfbe7256353f21a67eef752dc39b5e5816fc61c0"
+
+[[files]]
+file = "BloodMagic-1.18-1.20.1-3.3.8-50.jar"
+hash = "8bf5750c4ff10b13f1cfc57efeadb321e11d52a882c3905006dfe3287c3bedf0"
+
+[[files]]
+file = "Bookshelf-Forge-1.20.1-20.2.15.jar"
+hash = "7980d4a0beed1dcd2c283cf65f3c93f6b0085833f3ac490014979c95f1dfaf67"
+
+[[files]]
+file = "Botania-1.20.1-456-FORGE.jar"
+hash = "3cf540357c9cb5e460266b17a02617656df6cc7090a565fca2a462b1c3aba4ae"
+
+[[files]]
+file = "CommonCapabilities-1.20.1-2.9.11.jar"
+hash = "caf68731fbfb061f5c1a52c7e62bded0da8bfcaafda149d7eca273ee90e87722"
+
+[[files]]
+file = "Connector-1.0.0-beta.49+1.20.1.jar"
+hash = "caf19c97c0fce9158e03e354d4ebf556e8f1745c868da5dc4f6b7498727ab29f"
+
+[[files]]
+file = "ConstructionWandsRevived-1.20.1-4.0.3-Forge.jar"
+hash = "2e79239236d54b6deb548367d65878558fa0eb95d3b932b69aed72abcb4061ab"
+
+[[files]]
+file = "Controlling-forge-1.20.1-12.0.2.jar"
+hash = "516308a93824119f6a1ebc75425aa21ee8f8de0c331942793a054ba6d9c24944"
+
+[[files]]
+file = "Corgilib-Forge-1.20.1-4.0.3.6.jar"
+hash = "6f337ceae789bd31f39c0c4e1bfa1bc094dbfcc2d8e4eee3c8b6f50750891298"
+
+[[files]]
+file = "Croptopia-1.20.1-FORGE-4.0.1.jar"
+hash = "bbd35cbdbe8b9d20a70ab79a42781a82f19f51de068861c431879becbce66d28"
+
+[[files]]
+file = "Cucumber-1.20.1-7.0.16.jar"
+hash = "b586a3cd1de362c365f923e5c325273916822f4b3a792c0d9ff6747d7deb2be6"
+
+[[files]]
+file = "CyclopsCore-1.20.1-1.22.5.jar"
+hash = "9d2c1a8df02be2a4282bd64a39e58a788f3874d5098d53224620051694abe4b4"
+
+[[files]]
+file = "Dungeon Crawl-1.20.1-2.3.15.jar"
+hash = "71e1b8ceaf20c3102ae42ef2761ca47f30fe4cbd20ecbb687df2ce75d1785514"
+
+[[files]]
+file = "DungeonsArise-1.20.x-2.1.58-release.jar"
+hash = "f8f1254dbe7ed7c1d5403f20361a36f0d0587c82b71313e3f427c7f1ce7c8a90"
+
+[[files]]
+file = "DynamicTrees-1.20.1-1.4.11.jar"
+hash = "24885db0f7550055f628c02f0d274bbdd495cd8c6c3bc682b2545beadaf9c020"
+
+[[files]]
+file = "EnchantmentDescriptions-Forge-1.20.1-17.1.21.jar"
+hash = "909d1941d4ef6e4b7336738ee31380d6e1117c3c22feb70b64fed47f1cba2b07"
+
+[[files]]
+file = "EnderIO-1.20.1-6.2.18-beta-all.jar"
+hash = "9d1471e6d4562d0a50f0564bc46573b87fd738bd440fe19397d31847da20f172"
+
+[[files]]
+file = "EnigmaticLegacy-2.30.1.jar"
+hash = "cf8488350ccb03fdc5e1f3508a30137234b6dc85ea258b9ee37ceaa485f34024"
+
+[[files]]
+file = "EpheroLib-1.20.1-FORGE-1.2.0.jar"
+hash = "8924a015f28348c806e6680addc2d5a8bcaf8439dd51ce48ce3b2f2b0e522407"
+
+[[files]]
+file = "EvilCraft-1.20.1-1.3.7.jar"
+hash = "1ab6d8d94c396a765dd4ac44870ba6d448580b37899a62c1187046d79bd14cbd"
+
+[[files]]
+file = "ExplorersCompass-1.20.1-1.4.0-forge.jar"
+hash = "0d9a7705f39a9eac19c33e0fbe5422280048991a341dc0d9471bff32111c502c"
+
+[[files]]
+file = "Explorify-v1.6.6.mod.jar"
+hash = "76aa6b3392b316c8bbc9f8a5005818bb882ceb8a2762a5971fb2d96414521a77"
+
+[[files]]
+file = "ExtendedAE-1.20-1.4.22-forge.jar"
+hash = "3689f700b9a438cc6c690ba1addc61bc00f60000b30947d0cd7a18de439a7137"
+
+[[files]]
+file = "FarmersDelight-1.20.1-1.3.4.jar"
+hash = "34f03eb671ea1ca579b00c98e4541404cb96d1a292014aed9cc5eb45ad8afbce"
+
+[[files]]
+file = "FluxNetworks-1.20.1-7.2.1.15.jar"
+hash = "8d24f39b6e1b2d83426a28a62ae0b65294b7e6e925e39a26b62f8ae077f54a89"
+
+[[files]]
+file = "FramedBlocks-9.4.3.jar"
+hash = "58f4a8d8fb759a9db8754d83461df1b7b2e94426888259286d3acc316e6c6589"
+
+[[files]]
+file = "GlitchCore-forge-1.20.1-0.0.1.1.jar"
+hash = "e42a8b513da08a910c133caeafad9fc2fcc22fdaaa2eb3e2516e9112a5a0db61"
+
+[[files]]
+file = "Glodium-1.20-1.5-forge.jar"
+hash = "fc419cb5bf511750c0a2da498b925f5122ac4f78617aca6630fe80abf0b6f460"
+
+[[files]]
+file = "HostileNeuralNetworks-1.20.1-5.3.3.jar"
+hash = "dcddfb263a0eaf3d69c160d3532802b7f821cb4cc8f6a62aa8c35adde4eaa592"
+
+[[files]]
+file = "IceAndFireCE-1.3.2-1.20.1-forge.jar"
+hash = "96fcf804ca110c8abc13a3cd996f51f8d6481c2dd621cd9d72fcddec8d967b63"
+
+[[files]]
+file = "ImmediatelyFast-Forge-1.5.6-1.20.4.jar"
+hash = "fdf5728ac785c12e4dd7bf1c7b5be133ff6228674fe9ca56f5b445b775f75cc1"
+
+[[files]]
+file = "ImmersiveEngineering-1.20.1-10.2.0-183.jar"
+hash = "061dd0e8e066dc39277736d5607a47a18fee4aff428de3363882f96e5c405aaa"
+
+[[files]]
+file = "ImmersivePetroleum-1.20.1-4.3.1-36b.jar"
+hash = "cec000b892ae56452c54471a6411ee8f7afcec9b37eb7a3fb0319cf015983173"
+
+[[files]]
+file = "IntegratedCrafting-1.20.1-1.4.11.jar"
+hash = "37b47826346781535588d91f4dd24c22d46190967083d6b9ef64bbebc41c20f3"
+
+[[files]]
+file = "IntegratedDynamics-1.20.1-1.31.5.jar"
+hash = "520ae4f904da2e75be6c1ffd1789f6f63e02d164f2d7f9ce7c8df58e090a434f"
+
+[[files]]
+file = "IntegratedTerminals-1.20.1-1.7.2.jar"
+hash = "8ebc7681e7aa74e3f4fd4d20c158f3116f8e94ab2e856f778228c6ae83e269bc"
+
+[[files]]
+file = "IntegratedTunnels-1.20.1-1.10.1.jar"
+hash = "0aeff1d7e9e18149a60b3757d25878b33b72cc2089c32963495328fbea8385d2"
+
+[[files]]
+file = "InventoryProfilesNext-forge-1.20-1.10.20.jar"
+hash = "2f664f23ed031f6cfacce01b0461c450e2248435936cb6b7e2e0463c6ec56343"
+
+[[files]]
+file = "Jade-1.20.1-Forge-11.13.3.jar"
+hash = "a632c77975e5aedff6322b0072f8b0db3f5d4bf914df6bdcc87d1aea4d5f55f4"
+
+[[files]]
+file = "JustEnoughResources-1.20.1-1.4.0.247.jar"
+hash = "311d3a83db489d27b96cd15deb690ce64c78cffb552c25c3dff85956a14ec09e"
+
+[[files]]
+file = "Kiwi-1.20.1-Forge-11.10.3.jar"
+hash = "803753d53e22124713e66c01559eb0a502e0ccba996ce7e89a9169e48a2660e2"
+
+[[files]]
+file = "L_Enders_Cataclysm-3.31.jar"
+hash = "c29dcf940168208517b72f2d9965828b106a6b94cbea55d5001558c69a27b362"
+
+[[files]]
+file = "Mantle-1.20.1-1.11.128.jar"
+hash = "7006205556fef70b0d8c3dc96f6bc98707168e0b74f580d83a97857580d0c49d"
+
+[[files]]
+file = "Mekanism-1.20.1-10.4.16.80.jar"
+hash = "3b0d191fa4a45e662f9725991d76a30192f30186abb2ba694b873b5f7b9358d2"
+
+[[files]]
+file = "MekanismAdditions-1.20.1-10.4.16.80.jar"
+hash = "980a86196b872ca7a66a76d37fe2119097beb8e9cc7f0fad44aa0bb47f7d83a4"
+
+[[files]]
+file = "MekanismGenerators-1.20.1-10.4.16.80.jar"
+hash = "be2d5b8553f8638cfabf491002f95cef6acef210f627addb391f5af713502512"
+
+[[files]]
+file = "MekanismTools-1.20.1-10.4.16.80.jar"
+hash = "29089222fd52d272d767d7d2f62b9e6b401b3280a212be096eaedb0fc48aacfb"
+
+[[files]]
+file = "MouseTweaks-forge-mc1.20.1-2.25.1.jar"
+hash = "6c27d16aa715ac6613a55fc463739e2c7b78279e4e4c4cede299e4a2d4a70f08"
+
+[[files]]
+file = "MutantMonsters-v8.0.8-1.20.1-Forge.jar"
+hash = "9a1835dd388a04c37acb1384e7c39650804103b3dd9d4b3910fd49022d18a4bf"
+
+[[files]]
+file = "MysticalAgradditions-1.20.1-7.0.12.jar"
+hash = "47d4da9247889bb3992406a6c5ad7d87ea0d1bfc02df10fcc5b3963b0861a0f7"
+
+[[files]]
+file = "MysticalAgriculture-1.20.1-7.0.24.jar"
+hash = "f9c5f8ac46d354e00b8ec0d5abfc3a224a78d15c521928f788b21bbe7792206d"
+
+[[files]]
+file = "MysticalAgriculturePlus-4.-1.2-forge-1.20.1.jar"
+hash = "c2128ec3f03f32ad4d1edaa2e2fcd5b0708afd14916d9173eb0c4c5aa7a37a31"
+
+[[files]]
+file = "NaturesAura-39.4.jar"
+hash = "df1c4dffce5d02695031c674e6fd7b34b8a67cece88400c48e942bb27b8fff6d"
+
+[[files]]
+file = "NaturesCompass-1.20.1-1.12.0-forge.jar"
+hash = "bc3601e9e050802569647de843fe9d3160934c5f31412cba62ca2ea8c1485197"
+
+[[files]]
+file = "OctoLib-FORGE-0.5.0.2-1.20.1.jar"
+hash = "ba29d707cb19c718f39a035218bab3f72046f734943a9be5d30efff82345b259"
+
+[[files]]
+file = "Oh-The-Biomes-Weve-Gone-Forge-1.8.3.jar"
+hash = "5bab546a8a2e541823f4e39eea1618adc80832c4493a9f691fe2639daa738c17"
+
+[[files]]
+file = "Oh-The-Trees-Youll-Grow-forge-1.20.1-1.7.4.jar"
+hash = "f44112ed556dcde6fd01cb7f4ae8fa518e4ff167ba3554465410198dbcd27188"
+
+[[files]]
+file = "Patchouli-1.20.1-85-FORGE.jar"
+hash = "05f7b5d52f6b8f0fd7f8b4822fa07a192d1394d83a264309c9d221d6d4fd21c5"
+
+[[files]]
+file = "Placebo-1.20.1-8.6.3.jar"
+hash = "1cdf906cfbcbb5e5be2ef1bb721f79a24b01bd2ac559c8cdbfb7693f62421571"
+
+[[files]]
+file = "Powah-5.0.11.jar"
+hash = "22f16ac88e8064f4f7fd94fb88fad3c8723dbd6fa5c11b7fd73c078c293184fa"
+
+[[files]]
+file = "ProjectE-1.20.1-PE1.0.1.jar"
+hash = "f51f387e56307e7cda26915ca0c789760d85e97a8b40b8bfa0988be66371d018"
+
+[[files]]
+file = "PuzzlesLib-v8.1.36-1.20.1-Forge.jar"
+hash = "103f1d46c16023e346802a9b2024db885cf8dc3a43ee5106bcd5ed8165073efd"
+
+[[files]]
+file = "Quark-4.0-462.jar"
+hash = "c90b96f049d92825c4a103721988c80d72e5ad380d17be46a0f53e114874c478"
+
+[[files]]
+file = "Searchables-forge-1.20.1-1.0.3.jar"
+hash = "c1a76e93886210574d3f298c0461241fb711e52ac22c7a04d3236840f29e6576"
+
+[[files]]
+file = "SereneSeasons-forge-1.20.1-9.1.0.3.jar"
+hash = "650c35858d335d45adea5445ffaed25ccd433f5cbfe4936ac2694b250177b674"
+
+[[files]]
+file = "SmartBrainLib-forge-1.20.1-1.15.jar"
+hash = "665f65f77cc36379a9ae11c09db5d9efa1ad4f8d017edc8f65903ff27cacdb1d"
+
+[[files]]
+file = "SnowRealMagic-1.20.1-Forge-10.7.0.jar"
+hash = "969b0e396dc1d5f2fd3783b3638fc49230fe143ea5329584b27e558a77a20dac"
+
+[[files]]
+file = "SpartanWeaponry-1.20.1-forge-3.2.1-all.jar"
+hash = "2736ac2dd52a7b3a188df454e61a4154cd36e273fa770f3ab89dcf6e732e88ad"
+
+[[files]]
+file = "Steam_Rails-1.7.4-forge-mc1.20.1.jar"
+hash = "da5cb496b4753decfeaa7963c8b5492ab89da312261d09c9a520a46f07d47960"
+
+[[files]]
+file = "TConstruct-1.20.1-3.12.1.231.jar"
+hash = "474bb3e14646be1b4e343aa0d3a8482ff5db6350da19355fac6c5ddd2050ac19"
+
+[[files]]
+file = "TerraBlender-forge-1.20.1-3.0.1.10.jar"
+hash = "c109016f46ca9bdae69976bf080bbf2e8e5968cb66c0a78845f8ca6af5dbbeb1"
+
+[[files]]
+file = "The_Undergarden-1.20.1-0.8.14.jar"
+hash = "43029e388ab455f8c9bcfc8653b9a57a3eb1ff6b435cf6e58722d2d4c50d2444"
+
+[[files]]
+file = "Towns-and-Towers-1.12-Fabric+Forge.jar"
+hash = "9c8115af7109579da990249fdd67b38323a45be70f8a3a962b61da69c7021984"
+
+[[files]]
+file = "WOC-Remastered-1.5.0-forge-1.20.1.jar"
+hash = "d09cfc4267d1b64dcf45faf0ee9ae9f4eaf612a6b19caf45cf1466b9573b25a5"
+
+[[files]]
+file = "WeaponsOfMiracles-2.0.171-mc1.20.1-forge.jar"
+hash = "9dc14661ab2604dfc68c233b928519ed111aa0eda26d2b45627a2a858cff4e4c"
+
+[[files]]
+file = "YUNGs-Better-Caves-Forge-1.20.1-2.0.10.jar"
+hash = "e9aefdac9f1c6fbb95d383a4212b9cd9ef36ff92cde541a13b5a280cc1d98eda"
+
+[[files]]
+file = "YungsApi-1.20-Forge-4.0.6.jar"
+hash = "101c30d01d0cf9d86190f578eb1e43bd06b64092e95662a00ef52946f472c7b1"
+
+[[files]]
+file = "YungsBetterDesertTemples-1.20-Forge-3.0.3.jar"
+hash = "5a74294725232c665b908af6e25224d111550cf69d74613e415b9f48ff150d16"
+
+[[files]]
+file = "YungsBetterDungeons-1.20-Forge-4.0.4.jar"
+hash = "93c24e4075c51da0866f3fc92322bdb60e590ac2cd78dce275460839c54c36f5"
+
+[[files]]
+file = "YungsBetterEndIsland-1.20-Forge-2.0.6.jar"
+hash = "05c2f43a67116f0bbca32d903b55ce1655b9319ed6554080de02bd1d0c232a83"
+
+[[files]]
+file = "YungsBetterJungleTemples-1.20-Forge-2.0.5.jar"
+hash = "728c0a807742356887edf7d4f736b3870b7c84007ec9c495c27da1dc0b61078d"
+
+[[files]]
+file = "YungsBetterMineshafts-1.20-Forge-4.0.4.jar"
+hash = "6632e7bcc58325098e85bcb755483de7cb3af92a5ea548f3b5c0162cbf0dc1dc"
+
+[[files]]
+file = "YungsBetterNetherFortresses-1.20-Forge-2.0.6.jar"
+hash = "12cffc99dccca69d294ba5bc39c331367794b339061572a6f3773620303a2f51"
+
+[[files]]
+file = "YungsBetterOceanMonuments-1.20-Forge-3.0.4.jar"
+hash = "bea2640c4afeb5231362a756d886ca4f246c7951175c91348272b3ce5d483bae"
+
+[[files]]
+file = "YungsBetterStrongholds-1.20-Forge-4.0.3.jar"
+hash = "054b0a1be86510ed6bd05de66a29200f13f5603c0c9eb7e62074ddc3d19cb0e4"
+
+[[files]]
+file = "YungsBetterWitchHuts-1.20-Forge-3.0.3.jar"
+hash = "24b3bdc844755e8a39571b5000d8dd829543f7b150d154016ccd926e47d06a71"
+
+[[files]]
+file = "YungsBridges-1.20-Forge-4.0.3.jar"
+hash = "728e49e81a088291c75835130f59357fe772d77c1f2de91c63872579d5485f6c"
+
+[[files]]
+file = "YungsCaveBiomes-1.20.1-Forge-2.0.5.jar"
+hash = "b799668cbbc0903e885f5b638119d0221186e5dbfe812eaf391f86ab8a97bd42"
+
+[[files]]
+file = "YungsExtras-1.20-Forge-4.0.3.jar"
+hash = "3def0d66debef6185df82f6b777ec382a59dc66da47c8f081e69cc059da1d98d"
+
+[[files]]
+file = "YungsMenuTweaks-1.20.1-Forge-1.0.2.jar"
+hash = "aea6b2a1580029f376ee06025be6fe280cd1bcfa8b91199319d94e19528753f0"
+
+[[files]]
+file = "Zeta-1.0-31.jar"
+hash = "cd1786902a79434f8fd762d741019d9c8a79725fef7e30a89c153c934e1e6a9e"
+
+[[files]]
+file = "[forge]ctov-3.4.14.jar"
+hash = "c4b0326efa655b180cc2b9d87994ca639ee4415debbf45788f665e9f4f864d3c"
+
+[[files]]
+file = "ad_astra-forge-1.20.1-1.15.21.jar"
+hash = "d84dc1182b4c570d955df67b80703dc058ce944c7d9b0702e3577934c96d864c"
+
+[[files]]
+file = "alexscaves-2.0.2.jar"
+hash = "131e205ce3eed384d701b336d8a0d4a671108ed56b6eff6014f0e407db2997f0"
+
+[[files]]
+file = "alexsmobs-1.22.9.jar"
+hash = "16bc5bcc19db9029c24f951346ec71098e6f5b0afef96e61894a2e9407aad37c"
+
+[[files]]
+file = "appleskin-forge-mc1.20.1-2.5.1.jar"
+hash = "e12419e43e3babc810af289403c5cd96bd7f09809b389acc6bb2f122b4b2a426"
+
+[[files]]
+file = "appliedenergistics2-forge-15.4.12.jar"
+hash = "b9c5928893a20d3feb0b4393e2c23d756a16d9abee24d9c14c98e6096d53844d"
+
+[[files]]
+file = "architectury-9.2.14-forge.jar"
+hash = "218b471d0b8a1f6cda14cfc1beb9eeb0df54304500acc6c5613d9b88ec65d9af"
+
+[[files]]
+file = "ars_elemental-1.20.1-0.6.8.0.jar"
+hash = "2172db18ab7a4f43da49a2bb245b3d90f1c6cd8f7ce7905870dbc60e3f5ad40b"
+
+[[files]]
+file = "ars_nouveau-1.20.1-4.12.7-all.jar"
+hash = "1f1debc282a0c379c1141f2840ea294eede6f6b544c589663f40bbe17b59a1af"
+
+[[files]]
+file = "artifacts-forge-9.5.20.jar"
+hash = "d9e5413bab156b00896c780272ff00bc5dbdc7b3c8fb3ebc70696272b300afe4"
+
+[[files]]
+file = "athena-forge-1.20.1-3.1.2.jar"
+hash = "64eec9cffb8847a459536096ac396b135ffb07c7d9d13c6a47d9cd7b251276ab"
+
+[[files]]
+file = "atmospheric-1.20.1-6.1.1.jar"
+hash = "a844bc2dcba6381051c64e04ea6388465ce97c53f1410b59f5dd4a91f5ea476f"
+
+[[files]]
+file = "autumnity-1.20.1-5.0.2.jar"
+hash = "01e6b9b3020a045fffd7113ba35fdad8d5411079c1b3a8a8944ff0755a275952"
+
+[[files]]
+file = "baguettelib-1.20.1-Forge-2.0.7.jar"
+hash = "ee4f97eff5bba00e37ea1ab72608b8fdf65964741eaf29a91b030bc5a80dbc9b"
+
+[[files]]
+file = "balm-forge-1.20.1-7.3.44.jar"
+hash = "ad11d968770bb1ce73377626b6f1dcd4ae6f8be1ef6f37cee9b872b8176aebd3"
+
+[[files]]
+file = "better_weaponry-3.1.2-1.20.1-forge.jar"
+hash = "d2f7271dedf14d8c95455c91c92e25bebdf97c1c671fcc096f76e4562f2b5989"
+
+[[files]]
+file = "biggerreactors-1.20.1-0.6.0-beta.10.5.jar"
+hash = "191b777594ccdd3370ca5a5dafea0ed9fef001e6415d80ea0574674ed69d4e3b"
+
+[[files]]
+file = "blue_skies-1.20.1-1.3.31.jar"
+hash = "dda5351a7d75f8074e9878912140fd5ab2fe4e74d7678d4f9c52c0b86bce9748"
+
+[[files]]
+file = "blueprint-1.20.1-7.1.5.jar"
+hash = "ab6782901ffb7b08b86325897fb3a2194e0fb1a346af316d74707101c36afb9f"
+
+[[files]]
+file = "bookofdragons-1.4.2-1.20.1.jar"
+hash = "359c06a1d3255379791e3bdf60e8c6776d16d74e3a9e75a8d6ae5f47358d5e86"
+
+[[files]]
+file = "born_in_chaos_[Forge]1.20.1_1.7.5.jar"
+hash = "9f242f4f3330f3d0d985f5f3ce9a92fe09016ff9c6162252f201d17009b28d7d"
+
+[[files]]
+file = "botarium-forge-1.20.1-2.3.4.jar"
+hash = "470810a364ff4ad4d4fcd4e55798263938fc893970eacecc58e8b741a392b1cf"
+
+[[files]]
+file = "bsspellbooks-1.0.0-beta.jar"
+hash = "b3e3da2c051dc0c2cfa4862ade02788f5818dc9ab358f94bd4067248f63bd7e8"
+
+[[files]]
+file = "buildinggadgets2-1.0.8.jar"
+hash = "59efb399a4acdb69a01a970b1f1e3c5584495aabc726ff40857ab4aed9372c83"
+
+[[files]]
+file = "buildinggadgetsae2request-1.20.1-forge-1.0.0.jar"
+hash = "dabe895b44f192f95e4e4861fe0d4e776ae734c24297ec417798d68dcef6f2ef"
+
+[[files]]
+file = "caelus-forge-3.2.0+1.20.1.jar"
+hash = "37495445e79df8b30a3a038a0051f3c8aa8447f91a9d0aa0d20baef69dda9368"
+
+[[files]]
+file = "carryon-forge-1.20.1-2.1.2.7.jar"
+hash = "d7470921fc5ff988788d43409083f62478aecc91f4b81d7e6b63c80c933d4613"
+
+[[files]]
+file = "champions-forge-20.1.1.6.jar"
+hash = "89363086a41faf79472f825b6ed01cee93ed42a8401f040c56afbc8cd8b0e44a"
+
+[[files]]
+file = "chipped-forge-1.20.1-3.0.7.jar"
+hash = "300e02535342b710fb34409821de9d097b0d8b17f56a57a17d75d05c4c1c5b63"
+
+[[files]]
+file = "citadel-2.6.3-1.20.1.jar"
+hash = "56c7ab87348a5292583aac787b6cf11b5193e77f02af1d17ea75a96f8640b3ce"
+
+[[files]]
+file = "cloth-config-11.1.165-forge.jar"
+hash = "fa3ffb5129951f8ad5066fe3f2a9003b491e2f82c5aae2094045f4b65421c4fc"
+
+[[files]]
+file = "cofh_core-1.20.1-11.0.2.56.jar"
+hash = "d7cd3ec8083e294e17cb50fe607b416c1dc83ce885e53ba3995d86e028f790e0"
+
+[[files]]
+file = "comforts-forge-6.4.0+1.20.1.jar"
+hash = "56398103e0e3821c98f21a5b556d57deb0686b9f50868b4278ecb73cc9d2f42c"
+
+[[files]]
+file = "compass-to-map-journeymap-2.1.1-forge-1.20.1.jar"
+hash = "cf00e0806aaf0c7fc00017f94cb393fbd9f808b67ca40cc18b10eda504ec45b2"
+
+[[files]]
+file = "compass-to-map-xaero-0.1.3-forge-1.20.1.jar"
+hash = "86054b39cb6a2665f0fde7aab0d0e9da0916bc1bbc00c3284b3864c897edca3a"
+
+[[files]]
+file = "cookingforblockheads-forge-1.20.1-16.0.17.jar"
+hash = "c46b975a544140042b15d84d406e6f6a5424050ce994f46c2cd8e8a04df915c3"
+
+[[files]]
+file = "corpse-forge-1.20.1-1.0.23.jar"
+hash = "8d77c5fc8dc981c750a8e66d4665f055457f748f0ce49a303d9bc50347bdbf7c"
+
+[[files]]
+file = "corpsecurioscompat-1.20.1-Forge-4.2.1.jar"
+hash = "e175615cfc77c09b29c1312d9f93cc1e624523c589bb3eb8bfdaebcaeee7c6a9"
+
+[[files]]
+file = "create-1.20.1-6.0.8.jar"
+hash = "6fbb910c367dbce8e4fc7e5bf64b6edd4de980906ed00af8e47e4af843c0d9b0"
+
+[[files]]
+file = "create-new-age-1.2.0+forge-mc1.20.1.jar"
+hash = "4020388be67c4f13e2fcf28f630f5cb66e04421f0373deea6732423604f2d80e"
+
+[[files]]
+file = "create_ars_nouveau_compat-1.21.1-1.0.jar"
+hash = "bbe43eac6a112f6fd6e10e2abd25941c6943831114b089f9ade9d8155f7a6fa8"
+
+[[files]]
+file = "create_connected-1.2.4-mc1.20.1-all.jar"
+hash = "f0c5b5467f454ae79f96b7f5404ab052ecbed5121f8b17de7b12e714d14a38ad"
+
+[[files]]
+file = "create_enchantment_industry-1.4.1-for-create-6.0.8.jar"
+hash = "7f7889ba19518e16221b410ae4e1e9fba4c4ee1acaae85c5a3c4b866c97e6198"
+
+[[files]]
+file = "createaddition-1.20.1-1.3.3.jar"
+hash = "9bf3ae15d86ec95d128542caf10e4b5498e49ca02f725b9302d6daecd5eae1db"
+
+[[files]]
+file = "cristellib-1.1.6-forge.jar"
+hash = "3856ad565ea45d6189452d813e2f021b365b686d3b1adae5f747c56a1e535d9f"
+
+[[files]]
+file = "cupboard-1.20.1-4.2.jar"
+hash = "6a384b880c2429e017f83657438e1fc00d091592cc2860d6d2986094bac5d48f"
+
+[[files]]
+file = "curios-forge-5.14.1+1.20.1.jar"
+hash = "1e817919a35b37cf30524aaec73f0ca5130452f23f168f844854df282eb8e51f"
+
+[[files]]
+file = "decorative_blocks-forge-1.20.1-4.1.3.jar"
+hash = "19bc47b32258dd703b808f76e7b89da1746ecddaec4ad2bd5eaa356c0d2b3d87"
+
+[[files]]
+file = "easy-villagers-forge-1.20.1-1.1.23.jar"
+hash = "14338c76517912a248eaa9ae77db7c67f28b858d762f71e01373602909706cb1"
+
+[[files]]
+file = "ecologics-forge-1.20.1-2.2.7.jar"
+hash = "1d9f7d1f460c1550fc67687c71881f567e6e0f66bb852156e44580e880fe97f6"
+
+[[files]]
+file = "eidolon_repraised-1.20.1-0.3.13.jar"
+hash = "a8cff6bf65b6fd9ebf74bfd4b685623d3abde6ec541506dae106bc3d5ba7527c"
+
+[[files]]
+file = "embeddium-0.3.31+mc1.20.1.jar"
+hash = "eed3d1325f2acc2fd4e69bb495e5ccb91d962126ac5330f0582ebc2a3daf47fb"
+
+[[files]]
+file = "emc-for-twilight-forest-0.1.0+forge-1.20.1.jar"
+hash = "c3f3f0087637b1acc4d88ac1b2a3266389c7ae1358a4764f91d7357022b7941e"
+
+[[files]]
+file = "ends_delight-1.20.1-2.4.jar"
+hash = "17a4c5dd925f16ef9592c937f186dfb69d734aed9eb17e2a31ae8049edcf3690"
+
+[[files]]
+file = "entityculling-forge-1.12.3-mc1.20.1.jar"
+hash = "6e2e5bee12bca8295cfbe944dded983ce8f328125f28714b116c51ad309f428d"
+
+[[files]]
+file = "epic-fight-20.14.17-mc1.20.1-forge.jar"
+hash = "69566cf70ae2d91d3f2564c608f014c87e290cef6215c2a27719851165485f73"
+
+[[files]]
+file = "epic-fight-invincible-lib-20.14.8.2-mc1.20.1-forge.jar"
+hash = "0017db1a54bca5ac90ac7e4010e3a59a93ab287ad2a6b68b6781dd5beabf31ed"
+
+[[files]]
+file = "fabric-api-0.92.6+1.11.15+1.20.1.jar"
+hash = "ffb61c81b9025297048fd647902f4c67c016073c0e94da100125e9aa1168c194"
+
+[[files]]
+file = "farmersrespite-1.20.1-2.1.2.jar"
+hash = "21c15ef71f66684cbd94080e04649741bdf2b2ea6a6d542783e8961365d090bb"
+
+[[files]]
+file = "faunaengine-1.3-1.20.1-forge.jar"
+hash = "e8c5783953a262224821ae6f69e3ac8eccf946c7fe19f7223a5e136bd8e5408c"
+
+[[files]]
+file = "ferritecore-6.0.1-forge.jar"
+hash = "9c2c9396a49e796d88497758caa4637d2bcbb433c318e2dd9cebcffbaf0f6c54"
+
+[[files]]
+file = "forbidden_arcanus-1.20.1-2.2.6.jar"
+hash = "f45d9d919b5e2ee2574fbfac340293420db80327c543dcf9c1b4fd3a79c8cc61"
+
+[[files]]
+file = "ftb-chunks-forge-2001.3.9.jar"
+hash = "034f71332ec58a4d3b9fb0a750492aa63ec68e8f0d4f59804d0936cf7c50bbd3"
+
+[[files]]
+file = "ftb-library-forge-2001.2.13.jar"
+hash = "41810281b65336265cae2c88412022d02f2f0a3f28c66a06173d86f98acf14a7"
+
+[[files]]
+file = "ftb-quests-forge-2001.4.22.jar"
+hash = "9ea9d159a78a2724cfe0457b024680fdb52a2126eff9cfa5280a30578f647a68"
+
+[[files]]
+file = "ftb-teams-forge-2001.3.2.jar"
+hash = "b1cb4d82ea9f137a87e12a7aaf3329619294b56f7d70337dfd557a76e10b6e07"
+
+[[files]]
+file = "ftb-ultimine-forge-2001.1.8.jar"
+hash = "b80dde55b2c91fd27f09f15ed2aefb0756c7bd704316e488ae8a06b179e85730"
+
+[[files]]
+file = "ftbxaerocompat-forge-1.4.0-1.20.1.jar"
+hash = "34149d097ca3418953d874f83c3cf70bd3d124275adc4befbaba9d4de00f3e85"
+
+[[files]]
+file = "functionalstorage-1.20.1-1.2.10.jar"
+hash = "09a8ac86345b8a9090119b4b0a101bada38245c1a2f4c8b0d3e0f8c391c7396e"
+
+[[files]]
+file = "fusion-1.3.17-forge-mc1.20.1.jar"
+hash = "0f04f179c2e436a4f670861c91d523e89fb18392ef4ae1983e8e036c366cfdfc"
+
+[[files]]
+file = "geckolib-forge-1.20.1-4.8.6.jar"
+hash = "6a7b96faf47ff6f925a0934795a3a61fca098fb82881f5be5b48bb6e18ab4019"
+
+[[files]]
+file = "graveyard-FORGE-4.0.1+mc1.20.1.jar"
+hash = "e25cd81622f36875cc2a9cda69da91211989e6fbcc8ce48b3f29344a4b889957"
+
+[[files]]
+file = "guardvillagers-1.20.1-1.6.20.jar"
+hash = "dc91cabda1c044a1479231bd181f55e00ad3eaaf9ae1e9dfdade17693792f787"
+
+[[files]]
+file = "guideme-20.1.15.jar"
+hash = "cf8052ab3da121012efc59a20e731c24bfe7488dfa556c9b88809f42dea3b24a"
+
+[[files]]
+file = "handcrafted-forge-1.20.1-3.0.6.jar"
+hash = "1da3c7c524bfb656bb370757af55f08f1678e8e1cb934e1c4c04aa773ed64a79"
+
+[[files]]
+file = "hexerei-0.4.2.3.jar"
+hash = "419db9f15af0ac694dc53a9cc99fa97c3a0ef787ae3d43d9aff87d2030e3f556"
+
+[[files]]
+file = "iaie-1.2-1.20.1.jar"
+hash = "6ee2515a3879c3898ad572f0c4d563ad28f81f0342dce961b8c70670522f0384"
+
+[[files]]
+file = "idas_forge-1.13.0+1.20.1.jar"
+hash = "5cd376424034f824c06361a31d4941fc1c9e2135613efbd2e69e69457cfc4e3b"
+
+[[files]]
+file = "immersive_aircraft-1.5.0+1.20.1-forge.jar"
+hash = "7e00754f893d910f301134e0cada37dde0be36c8df15ebf98a5b6512fa664077"
+
+[[files]]
+file = "industrial-foregoing-1.20.1-3.5.22.jar"
+hash = "9220ddde2c259c8dfa5c05ad23b26650dc9b2f3048c4aca3b1d9d6f4cd211f3d"
+
+[[files]]
+file = "integrated_api-forge-1.20.1-1.10.1.jar"
+hash = "ac1f8fc00722bdd4d6b6fa693db3c1c00fdcf905a75fe29d0a7085b5e4794aa5"
+
+[[files]]
+file = "integrated_villages-1.3.2+1.20.1-forge.jar"
+hash = "8e21bb3830e7d374eac8e8f10e7aeb017b61368d17221737035ee0d3ffb926e3"
+
+[[files]]
+file = "ironchest-1.20.1-14.4.4.jar"
+hash = "6bc75f288d2e8158d2e23c6881a1b341a894c38bab129ca0f20db6abd59d373f"
+
+[[files]]
+file = "irons_lib-1.20.1-2.4.0.jar"
+hash = "61cd9edddb7838365dcddb9bd0cfafd0d4361de89ea9abbfe6f5d54c6b69a70d"
+
+[[files]]
+file = "irons_spellbooks-1.20.1-3.16.4.jar"
+hash = "fcb035bb4041d4d9b0288da31ee770535c51aa6fa1f79476428e50a116dba20c"
+
+[[files]]
+file = "jei-1.20.1-forge-15.75.0.244.jar"
+hash = "55bcbee33cae77741b98f5a62a9e2085bf12a76565f0b4d035cab635fd01445c"
+
+[[files]]
+file = "jeirewired-1.3.4-omni.jar"
+hash = "052daac3fea302e14d53621c5b3f4a247f8e1302df748dabade691a12f66dfd3"
+
+[[files]]
+file = "jupiter-2.3.7-1.20.1-forge.jar"
+hash = "1c2442a90a0228d76518bece4484241e3d2c79e50eb4435afe5e7fc0fbcaac3d"
+
+[[files]]
+file = "kotlinforforge-4.13.0-all.jar"
+hash = "519df112f1341b6d715c53a86700ce9ae448b6ce48ca9f5b67c470344d9d3e5e"
+
+[[files]]
+file = "laserio-1.6.8.jar"
+hash = "f07fc6cb7f2aa28197e87ffc3a35062390259ad803d8996b08b13473c0af6790"
+
+[[files]]
+file = "libIPN-forge-1.20-4.0.2.jar"
+hash = "cb96fa15eddc74c243677f7f5b6e3ecaa87bb33f4854ae0353646f304058add6"
+
+[[files]]
+file = "lionfishapi-3.0.jar"
+hash = "d2fdaf7e9bc53fde7da4a86ab17018a3ed6c16fc2d46de5054e5a83e2bef7871"
+
+[[files]]
+file = "lithostitched-forge-1.20.1-1.4.12.jar"
+hash = "9a35a29c05b4318f90ee71b084c8c3a55c9a755b8643262c54288257f7b62adc"
+
+[[files]]
+file = "lootbeams-1.20.1-1.2.6.jar"
+hash = "4660197524c9198ca93b20999204881a007df452e3bd2151358ea6b844e86b3f"
+
+[[files]]
+file = "lootintegrations-1.20.1-4.9.jar"
+hash = "01622870be232b4274311892c6d940d1b04fbe126408be8d19dedb4dc50bb108"
+
+[[files]]
+file = "lootintegrations_integrated-1.6.jar"
+hash = "5a8c17f2daf79fec8be1ab8305c97cf078af52fc36f54f44e1b08125c6a787f8"
+
+[[files]]
+file = "lootr-forge-1.20-0.7.35.94.jar"
+hash = "01200ee5889e6bcc3c5fa8f32b7b49a4bd58e653699eeb655c6f2dd314e3ce51"
+
+[[files]]
+file = "lostcities-1.20-7.5.10.jar"
+hash = "384451d2fa46d55063a3c0a451c0ba4e75da3329b1206ff694ca9cb1e5e85e6c"
+
+[[files]]
+file = "majrusz-library-forge-1.20.1-7.0.8.jar"
+hash = "4d58fc2db26343d6b163dbb8f8c98e554ada6fffb634b9896c2d274629090548"
+
+[[files]]
+file = "majruszs-difficulty-forge-1.20.1-1.9.10.jar"
+hash = "3a47dee789e49050e2819e1c173c7fc4d8020a8604e7ed9afb4017a941ba86f3"
+
+[[files]]
+file = "majruszs-enchantments-forge-1.20.1-1.10.8.jar"
+hash = "72bee9ecc0e23c40b59b3ee29b620765386ac7a43cb730182850cad261c9367e"
+
+[[files]]
+file = "matc-1.6.0.jar"
+hash = "87963ae51312f7407633ccdb79df980025ff7412b571139a85e1cd2e003e339c"
+
+[[files]]
+file = "mcjtylib-1.20-8.0.12.jar"
+hash = "8bacd2f2fcff6014b156f94c0606ebac06c1148a9fc08c096bfcd5ff27c3cfab"
+
+[[files]]
+file = "mcw-bridges-3.1.2-mc1.20.1forge.jar"
+hash = "95c5aae4e82758d5c0ca2ba61c4cf72e9240e53f68befe8104c68fa9f9b19eed"
+
+[[files]]
+file = "mcw-doors-1.1.5-mc1.20.1forge.jar"
+hash = "e975bdd5ed1d680e37fb2a6cda4f4eb5c42a837fa24b0cddabe7688df42c10af"
+
+[[files]]
+file = "mcw-furniture-3.4.1-mc1.20.1forge.jar"
+hash = "9f068315ac5ae7c4b76a6ac0679cde9be59d5cbf37488a477f13b95fe1cbc37d"
+
+[[files]]
+file = "mcw-lights-1.1.5-mc1.20.1forge.jar"
+hash = "174437555ff8b3938b5af8fa3f6efcc528fc101e90e35b89570323e4a3726f0a"
+
+[[files]]
+file = "mcw-mcwfences-1.2.1-mc1.20.1forge.jar"
+hash = "10deb617769e9674a767a3991af4c46afd081b5de42cee326f71ef2700a14313"
+
+[[files]]
+file = "mcw-mcwpaths-1.1.1-mc1.20.1forge.jar"
+hash = "9a809897462ca11c1920748b0fdf4555f05ef3650db1bd82016906795d068c9f"
+
+[[files]]
+file = "mcw-mcwwindows-2.4.2-mc1.20.1forge.jar"
+hash = "7674d829d5a38d91ca68061e087fded92e976e3e461edcf75117e37a257e8f10"
+
+[[files]]
+file = "mcw-paintings-1.1.0-mc1.20.1forge.jar"
+hash = "cbd805aa623a01db3ebce71ef1f80340e8036a348457a4848a3dce93df551e05"
+
+[[files]]
+file = "mcw-roofs-2.3.2-mc1.20.1forge.jar"
+hash = "3554317ad8d082a3d9fb5d8b387f5206e545323b4387ed1b93b7b3bf889def3f"
+
+[[files]]
+file = "mezz_config-1.20.1-forge-0.7.4.jar"
+hash = "53946363c89c0bc6cb164f73617a8b32e1796ed46b051abec8230ad29780d249"
+
+[[files]]
+file = "mifa-forge-1.20.x-1.1.1.jar"
+hash = "4e95c182de4fd2469824ecb3f101ea0a26bc04e57548895adf4fbe12a0419c9a"
+
+[[files]]
+file = "modernfix-forge-5.28.9-mc1.20.1.jar"
+hash = "2f328aac0c3f1610cb09ee1d995d20b744b0fecf2b213502bb64a179ba7bb23a"
+
+[[files]]
+file = "modonomicon-1.20.1-forge-1.79.3.jar"
+hash = "6a95475102948bff7046b53bc3882ebfdfcf8f0d7a5d14fe612e63680cfe18a3"
+
+[[files]]
+file = "modular-routers-12.1.1+mc1.20.1.jar"
+hash = "73927003853e062806916ce6cb009203bd083d0169de7380e114835a1fb8659d"
+
+[[files]]
+file = "moonlight-1.20-2.16.39-forge.jar"
+hash = "b8488c5004906c8d16f764dd121eaf1c01c7ef614a3f8d6b029f05c9bbcd7754"
+
+[[files]]
+file = "morebridges-forge-1.0.2+1.20.1.jar"
+hash = "cdfe55fde9e600c6c72f43865c7b5a623c0b7a23386c622f2709f6cbdd779655"
+
+[[files]]
+file = "mowziesmobs-1.8.2.jar"
+hash = "e8ce1768cda6f1e1fadd2321c92921b473bd0cee45ba4b8387fb30f8326cb31c"
+
+[[files]]
+file = "nethersdelight-1.20.1-4.0.jar"
+hash = "28b072bc5c09ee889468546676c9bf0268eaa415865704bbeeb33f6a37005a30"
+
+[[files]]
+file = "occultism-1.20.1-1.158.0.jar"
+hash = "21449cefa0a64ab6a8750cdbf1e0f90408366f6e90497cf4d0367c98b2159754"
+
+[[files]]
+file = "oceansdelight-1.0.2-1.20.jar"
+hash = "ea6ae6bd1459046b7d7fd2c515a80b6966ff2c629bdf22d6298f0a73432b932d"
+
+[[files]]
+file = "openui-mc-forge-1.20.1-0.0.20.jar"
+hash = "148ade3594af82ecac3f927297efed7937e33e52260e5a6e4c97b613bbb93dfa"
+
+[[files]]
+file = "packetweave-forge-1.20.1-0.1.7.jar"
+hash = "9a97dc160615b79f077c57d1bc1ba225e93537c9d4a6495846c86f8eb5a741f7"
+
+[[files]]
+file = "phosphophyllite-1.20.1-0.7.0-alpha.0.2.jar"
+hash = "9e9aab3a1751cc6a309b3fb55cc7c5545b3af5ae22d7d7566571e49851fe651e"
+
+[[files]]
+file = "pipez-forge-1.20.1-1.2.26.jar"
+hash = "f692b0a24c46c954358db8535248021deaf3399973c4e746ba1e3e115a8a48c9"
+
+[[files]]
+file = "player-animation-lib-forge-1.0.2-rc1+1.20.jar"
+hash = "90d9965cb9efdbda29fdc5610be3914cf7008bf5c392ff34f7ab25f96a852691"
+
+[[files]]
+file = "pneumaticcraft-repressurized-6.0.23+mc1.20.1.jar"
+hash = "8d5117f18a3f80eb6670cfb04f0a42a103195972bfdf429d2181587958ec4c38"
+
+[[files]]
+file = "polymorph-forge-0.49.11+1.20.1.jar"
+hash = "cb633f3a3220ccfd00efbb57fb37bf7be44b5266195103af26add462fa71d86a"
+
+[[files]]
+file = "quantified api-omni-2.2.4.jar"
+hash = "f3c71df7388f25e836ab99703fd641d5521e9f2092934e2033e0a005993363ae"
+
+[[files]]
+file = "quartz-1.20.1-0.2.0-alpha.0.1.jar"
+hash = "d36eb4bf742a083bcf7c2aaae27f7d038eaca3413feae644b0f2e2bc0b6cd7ba"
+
+[[files]]
+file = "rarcompat-1.20.1-0.5.jar"
+hash = "2de2a9cfd21edf676072ca7432ff9acdd28f8e077fcac90a46d3dea8f82bf9f1"
+
+[[files]]
+file = "rechiseled-1.3.0-forge-mc1.20.1.jar"
+hash = "357f27b9970493adf20d7876bc9f7c86168c961f973678ffcd9fcf8d034412e6"
+
+[[files]]
+file = "rechiseled_chipped-2.0-1.20.1.jar"
+hash = "6f742ee5d0aa4df3a416ceee3d2bb16e669d829a481cb394789f438536ae540a"
+
+[[files]]
+file = "relics-1.20.1-0.8.0.13.jar"
+hash = "2731d3b81533564c5d206faf94e4e8afaf928d97b47b720e5d6aaa017333096f"
+
+[[files]]
+file = "reliquary-1.20.1-2.0.69.1603.jar"
+hash = "68cbebcfb4fed03ec193b12902710f4ad7fa4f6a489c5c37515a725ae7b952e5"
+
+[[files]]
+file = "repurposed_structures-7.1.25+1.20.1-forge.jar"
+hash = "e252a6a5682ba9d2b362d81a429f7700bf79c7914adc51065af73cac9a581fcb"
+
+[[files]]
+file = "resourcefulconfig-forge-1.20.1-2.1.3.jar"
+hash = "c404b9e5cf8595427a72d4ca6ee5730289168762b463f169be3ae5dfe3727ded"
+
+[[files]]
+file = "resourcefullib-forge-1.20.1-2.1.29.jar"
+hash = "b13afb95231d88e1caea5a045967e0fc291b29020b0d26ad39e6f9e9a551fee8"
+
+[[files]]
+file = "rftoolsbase-1.20-5.0.9.jar"
+hash = "d1feac55936d8cba923c6cd3c352075fb8a91d778f63c89fb9c339197c2fd21d"
+
+[[files]]
+file = "rftoolsbuilder-1.20-6.0.14.jar"
+hash = "8e3f4d4656ce218fb8048265d518bb2f2b34bac1a9569ff35182aca69ef33f34"
+
+[[files]]
+file = "rftoolsutility-1.20-6.0.11.jar"
+hash = "2f12d79e63038465d09c9c272ccee2a6c301803ebc490173d0565e5583a4946b"
+
+[[files]]
+file = "sanguine_networks-1.20.1-2.0.1.jar"
+hash = "d648de13efc466bc7e299d44add4a8861b0f8ef00717e7802b7945c599552964"
+
+[[files]]
+file = "savage_and_ravage-1.20.1-6.0.1.jar"
+hash = "6df35846b724ff95aa2e54a858ff0b354e0fadd8caa49985e3a34006921cb257"
+
+[[files]]
+file = "shulker-box-tooltip-1.1.11.jar"
+hash = "6e5f41a5be934f8cedf8a9f604a06de41114a16d62a09b2ef29de1be20c2bbfd"
+
+[[files]]
+file = "silent-gear-1.20.1-3.6.8.jar"
+hash = "fe2110e38a789864d61c8bafafbe63f710b56cb3a3b17634b7c37e024d317512"
+
+[[files]]
+file = "silent-lib-1.20.1-8.0.0.jar"
+hash = "9ca45fb6d723474d145227bed27dd1791cca30ac96fd8f05084417b0779e0e01"
+
+[[files]]
+file = "smallships-2.0.2-forge-1.20.1.jar"
+hash = "9296279c692e424bbd358bc37170708828ddb4c4f683a2074b5e9dfa867d13c8"
+
+[[files]]
+file = "solcarrot-1.20.1-1.15.1.jar"
+hash = "629d6744c8d856c51c74c66eba4c252c6d62d392dbaf5b24ea690cd8f081e679"
+
+[[files]]
+file = "sophisticatedbackpacks-1.20.1-3.26.27.2293.jar"
+hash = "235582244381b4c84840225065e342f32f1067eefd2e75501dd5e79aaab80b6b"
+
+[[files]]
+file = "sophisticatedcore-1.20.1-1.5.47.2523.jar"
+hash = "56caac9bbfe07c5e80108f9cc28561c702e9c35e45f9c41f8b42f5bcbde43259"
+
+[[files]]
+file = "sophisticatedstorage-1.20.1-1.5.29.2277.jar"
+hash = "8efcf57cf8afcdff73dac34ba099a5327174274eae393bfc4b0438c34d404908"
+
+[[files]]
+file = "structure_gel-1.20.1-2.16.2.jar"
+hash = "1584a5aed31c0f63e53c29d53cf4e069cdabf358e785240cc500702dc5918e3e"
+
+[[files]]
+file = "supermartijn642configlib-1.1.8-forge-mc1.20.jar"
+hash = "bea425ef7e9cd27a7fc0f4b89e00cbd0a1ee050f071ecaa9f28f7238f400f0a3"
+
+[[files]]
+file = "supermartijn642corelib-1.1.28-forge-mc1.20.1.jar"
+hash = "43c0d115ec9f97155beb2a80e3b9d65e15d553d9bb00bcae113c0c599e8d4eef"
+
+[[files]]
+file = "supplementaries-1.20-3.1.45-forge.jar"
+hash = "120608f1a43a63701ba24f42f3d3fe2baa9e846b22d2483a5c5b3614c4e3bdca"
+
+[[files]]
+file = "suppsquared-1.20-1.1.29.jar"
+hash = "a972bcd468df4151d26bdfe5602e6e16fbd22efa23ba222e136d8b90c533d6bd"
+
+[[files]]
+file = "the_bumblezone-7.20.1-1.20.1-forge.jar"
+hash = "5e1ecdb9ef593215de68c41eb5221740a9091f34384801371a5cd1482b328cbe"
+
+[[files]]
+file = "thermal_expansion-1.20.1-11.0.1.29.jar"
+hash = "f44d9e2476deb0ce2700c3837aa6e99c6a6bc95bc2d89d69ebe34b6c3a612633"
+
+[[files]]
+file = "thermal_foundation-1.20.1-11.0.6.70.jar"
+hash = "8cb610abb3c835b47f9b4ec19be6a54104d1f61230b67a9d5bfd097c5ac45823"
+
+[[files]]
+file = "thermal_innovation-1.20.1-11.0.1.23.jar"
+hash = "cb9ae2b7184b01441687a9fd7ca534d861b37b46934003dc14f2675bc844150f"
+
+[[files]]
+file = "titanium-1.20.1-3.8.37.jar"
+hash = "e71e6400cb2e6b137d7c319ef58912c8e3bf652e74c1b8221160a85649b8ec5f"
+
+[[files]]
+file = "toms_storage-1.20-1.7.1.jar"
+hash = "08552be86f960111e501227707dc089c91b8a55f6c1be09baee188338576ff9b"
+
+[[files]]
+file = "trashslot-forge-1.20.1-15.1.5.jar"
+hash = "7f038937dffeebc3885d347c47622d504a562da0bcce7873c50f2753db0a3746"
+
+[[files]]
+file = "twilight_construct-1.0.7.jar"
+hash = "c9ed9bd79b3ab548c248e6a58c0fb4302b677bd3e7feb8d4a8f5c3a2727063fa"
+
+[[files]]
+file = "twilight_spellbooks-1.2.0.jar"
+hash = "965b4eac3b57a34900fc592d21416d68a3c5ffd8facf4ba838f5d09b27349dc6"
+
+[[files]]
+file = "twilightforest-1.20.1-4.3.2508-universal.jar"
+hash = "0bdc89263616d1b35c32ef82c5e9c14cbd20368e2fe8b468c72a28320be7a778"
+
+[[files]]
+file = "upgrade_aquatic-1.20.1-6.0.3.jar"
+hash = "f710dee89a146936b0a126bb429f4f741efb4f7374d8ed1d9db5d0bab172e24c"
+
+[[files]]
+file = "uranus-2.2.6-bugfix.2-1.20.1-forge.jar"
+hash = "00a868ea93363a3dbc2b5bdc3843692504294d16e94c014b563dafae7e68369f"
+
+[[files]]
+file = "valhelsia_core-forge-1.20.1-1.1.2.jar"
+hash = "d52ae1941c76ff57ee61943b38b5ae95a1e4bffa39604946bee1cfe52964f690"
+
+[[files]]
+file = "villagertradingplus-forge-mc1.20.1-1.1.1.jar"
+hash = "cc90af84a22be12814da2d090bf43ae28d11555e5687e9556bec4ad8fe53028c"
+
+[[files]]
+file = "waystones-forge-1.20.1-14.1.21.jar"
+hash = "fd6fe3c645328ea7be5bc6723d02c881e34650e0cbd4527ba59e42fa4cbe3c80"
+
+[[files]]
+file = "wind_spellbooks-1.20.1-1.0.3.jar"
+hash = "925189907f1f1a925751bf921685769e75c67d36d5ff46d12e2e774468865f61"
+
+[[files]]
+file = "xaerominimap-forge-1.20.1-26.6.0.jar"
+hash = "9b39cd06094d7631c8614d172d0ba8399c71c981530af417f12a7909fcb855bd"
+
+[[files]]
+file = "xaeros_waystones_compatibility-1.1 - 1.20.1.jar"
+hash = "d330d9cb7592035cf580a75621b1113c0fc50dd1ad7e1b5b071155930394f3da"
+
+[[files]]
+file = "xaeroworldmap-forge-1.20.1-1.47.0.jar"
+hash = "88c6d844163c95a94d92bc6d87d9011cc840bd6207c3099a81b113d4450a3f6b"
+
+[[files]]
+file = "xnet-1.20-6.1.10.jar"
+hash = "322ffc4969eabcfe2d8c6a714751f6bb2833d4e1c53c3f975a73790fa91c8577"

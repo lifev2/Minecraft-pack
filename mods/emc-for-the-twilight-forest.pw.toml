@@ -1,0 +1,13 @@
+name = "EMC for The Twilight Forest"
+filename = "emc-for-twilight-forest-0.1.0+forge-1.20.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "570256827586028920bc091e23e6e6b83db14ef6"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9208281
+project-id = 1745067

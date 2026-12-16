@@ -1,0 +1,11 @@
+#Set once the Seed of Seeds creator message has been shown.
+#Reset with /maplus creator reset.
+creator_message_shown = false
+
+[crafting_panel]
+	#Whether the Crafting Panel's search box is kept in step with JEI's (its J button).
+	jei_sync = false
+	#How the Crafting Panel's list is sorted: 0 by count, 1 by name, 2 by mod.
+	#Range: 0 ~ 2
+	sort = 0
+

@@ -1,0 +1,13 @@
+name = "Mystical Agriculture Plus"
+filename = "MysticalAgriculturePlus-4.-1.2-forge-1.20.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "e9400227573f0b8b3d284ef0909861693c180790"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10144264
+project-id = 1697141

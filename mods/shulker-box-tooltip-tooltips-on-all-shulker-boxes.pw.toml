@@ -1,0 +1,13 @@
+name = "Shulker Box Tooltip - Tooltips on all Shulker Boxes"
+filename = "shulker-box-tooltip-1.1.11.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "1a2df7506fe06b22ce84d7985073232e4023142e"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10229176
+project-id = 1864494

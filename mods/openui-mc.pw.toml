@@ -1,0 +1,13 @@
+name = "OpenUI MC"
+filename = "openui-mc-forge-1.20.1-0.0.20.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "77b7e47a0e48f5383e0cc7a8d5eb13b8cebd0d3d"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10004001
+project-id = 1661978

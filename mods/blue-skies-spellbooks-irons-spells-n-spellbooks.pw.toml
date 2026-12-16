@@ -1,0 +1,13 @@
+name = "Blue Skies Spellbooks: Iron's Spells 'n Spellbooks Addon"
+filename = "bsspellbooks-1.0.0-beta.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "1b63e557718bcc0f2b8afad74cd67aa0adbc65cf"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9585936
+project-id = 1801851
